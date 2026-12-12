@@ -23,8 +23,9 @@ requirement and writes no test code.
   values, the sort stability, the search escaping, the Unicode search and the
   exact SKU lookup.
 - Refer every data-dependent scenario to `contracts/seed/products.json`.
-- Clarify two contract descriptions with the permission of the QA owner: the
-  sort order is byte order, and a whitespace-only password returns
+- Clarify three contract descriptions with the permission of the QA owner: the
+  sort order is byte order, a whitespace-only password returns
+  `code: invalid_format`, and an empty `page` or `pageSize` value returns
   `code: invalid_format`. The edit changes no schema, path, status code or
   example.
 - Record the two ticket items that conflict with an approved answer. See

@@ -21,7 +21,7 @@ No OpenSpec change creates a requirement.
 
 - [x] 3.1 Count the scenarios per requirement. Check: `for f in openspec/changes/phase-1-scenarios/specs/*/spec.md; do awk '/^### Requirement: /{id=$3} /^#### Scenario: /{c[id]++} END{for (i in c) print i, c[i]}' "$f" | sort; done` prints the counts in the matrix below.
 - [x] 3.2 Confirm at least three scenarios per modified requirement. Check: the smallest count in the matrix is `5` (AUTH-002, AUTH-006, AUTH-007).
-- [x] 3.3 Confirm a positive, a negative and a boundary scenario per requirement. Check: the table below has a `P`, an `N` and a `B` in every row. Review it by hand.
+- [ ] 3.3 Confirm a positive, a negative and a boundary scenario per requirement. Check: the table below has a `P`, an `N` and a `B` in every row. Review it by hand.
 - [x] 3.4 Confirm that data-dependent scenarios name the seed file. Check: `grep -c 'contracts/seed/products.json' openspec/changes/phase-1-scenarios/specs/catalog/spec.md` prints at least `3`.
 
 | Requirement | Scenarios | P | N | B | Boundary cases |
@@ -43,13 +43,13 @@ No OpenSpec change creates a requirement.
 
 - [x] 4.1 Validate the change. Check: `openspec validate phase-1-scenarios --strict` exits 0.
 - [x] 4.2 Validate the main specs. Check: `openspec validate --specs --strict` passes.
-- [x] 4.3 Check the file scope. Check: `git status --porcelain` lists only paths under `openspec/changes/phase-1-scenarios/`.
-- [x] 4.4 Check that no code, test or contract file changed. Check: `git diff --name-only -- contracts .github services tests` prints nothing.
+- [x] 4.3 Check the file scope. The allowed changes are the change folder and description text in `contracts/openapi/api.yaml`. Check: `git diff --name-only origin/main` lists only `contracts/openapi/api.yaml` and paths under `openspec/changes/phase-1-scenarios/`.
+- [x] 4.4 Check that the contract changed only in description text. Check: a script reads `origin/main:contracts/openapi/api.yaml` and `contracts/openapi/api.yaml`, removes every `description` key recursively, and asserts that the two results are equal. The script is `/tmp/check-contract-desc.rb` and it is not committed. It prints `contract identical apart from descriptions` and exits 0.
 - [ ] 4.5 Open the pull request with the subject `docs(openspec): add auth and catalog scenarios (KAN-21)`.
 
 ## 5. QA owner selection
 
 - [ ] 5.1 Select, edit or delete the candidate scenarios. The ticket gives the agent the right to draft only.
-- [ ] 5.2 Decide the two items of `design.md` D-6: the empty query value and the code of a whitespace-only password.
+- [x] 5.2 Decide the two items of `design.md` D-6. Both are decided: an empty `page` or `pageSize` value returns `code: invalid_format`, and a whitespace-only password returns `code: invalid_format`. Both rules are in the contract.
 - [ ] 5.3 Confirm `design.md` D-2. A strict field set for `GET /auth/me` needs a requirement and contract change.
 - [ ] 5.4 Confirm `design.md` D-1. CAT-005 to CAT-007 stay unmodified until the Inventory Service and the Web UI exist.

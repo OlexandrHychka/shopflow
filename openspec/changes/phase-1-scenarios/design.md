@@ -108,11 +108,11 @@ The codes follow Q-25:
 | A value has a wrong type or a bad format | `invalid_format` |
 | The body has a property that the schema does not define | `unknown_field` |
 
-One case is still a judgement call and one case is now decided:
+Both cases are decided:
 
-- **Empty query value.** `pageSize=` and `page=` expect `invalid_format`,
-  because an empty string is not an integer. The contract does not state this
-  case. The QA owner can change it to `required` or to "treat as absent".
+- **Empty query value.** Decided: `pageSize=` and `page=` return HTTP 400 with
+  `code: invalid_format`, because an empty string is not an integer (Q-25). The
+  `Page` and `PageSize` descriptions state the rule.
 - **Whitespace-only password.** Decided: HTTP 400 with `pointer: "/password"`
   and `code: invalid_format` (Q-01, Q-25). The scenario asserts the code. The
   `RegisterRequest.password` description states the rule.
