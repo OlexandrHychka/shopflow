@@ -67,6 +67,7 @@ Key rule: **a test is derived from a requirement, not from the code**. An agent 
 - scenarios and acceptance tests are ready before implementation;
 - the implementation agent must not change the `tests/`, `contracts/` and `openspec/specs/` folders without a separate change proposal;
 - in `CODEOWNERS`, these folders are assigned to you, and `main` requires your review.
+- If a test seems wrong, stop and report it. Do not change `tests/`, `contracts/` or `openspec/specs/` without explicit permission.
 
 ## 5. Commands
 
@@ -104,3 +105,6 @@ The toolchain decisions and pinned versions are in `docs/adr/0001-toolchain.md`.
   3. Archive in a separate small pull request, branch `chore/KAN-<n>-archive-<names>`. Use `openspec archive`. If the change has no delta specs, use the option that skips spec updates (check `openspec archive --help`; do not guess).
   4. Show the QA owner what moved. Wait for the merge before the new epic work starts.
 - Archiving is the only step that updates `openspec/specs/` from a change. Do it only after the pull request of that change is merged.
+- If a branch for the story already exists and contains tests from the QA owner, continue that branch. Do not create a second branch for the same story.
+- Exception to step 3 of the epic start protocol: a change that only edits specs may be archived in the same pull request as its last commit.
+- Stale branches are deleted by the QA owner. The agent does not delete a branch.
