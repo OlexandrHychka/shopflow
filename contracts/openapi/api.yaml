@@ -212,7 +212,8 @@ paths:
       description: |
         Public endpoint (Q-17). The default page size is 10 (CAT-002). The
         maximum page size is 100 (Q-04). The default order is `sku` ascending
-        (Q-05). `q` is a case-insensitive literal substring of the name
+        in byte order, like `ORDER BY sku COLLATE "C"`, and not the database
+        locale (Q-05). `q` is a case-insensitive literal substring of the name
         (CAT-003, Q-06).
       parameters:
         - $ref: '#/components/parameters/Page'
@@ -340,7 +341,8 @@ components:
         The 1-based page number (Q-13). A page beyond the last page returns
         HTTP 200 with an empty `items` array and the real `total` and
         `totalPages` (Q-24). A value below 1 or above the maximum returns
-        HTTP 400 with `code: out_of_range` (Q-24, Q-25).
+        HTTP 400 with `code: out_of_range` (Q-24, Q-25). An empty value
+        (`page=`) returns HTTP 400 with `code: invalid_format` (Q-25).
       schema:
         type: integer
         minimum: 1
@@ -352,7 +354,9 @@ components:
       required: false
       description: |
         The number of items per page. The maximum is 100 (Q-04). A value
-        outside 1..100 returns HTTP 400 with `code: out_of_range` (Q-25).
+        outside 1..100 returns HTTP 400 with `code: out_of_range` (Q-25). An
+        empty value (`pageSize=`) returns HTTP 400 with `code: invalid_format`
+        (Q-25).
       schema:
         type: integer
         minimum: 1
@@ -597,7 +601,9 @@ components:
           description: |
             The plain password. It is hashed before storage (AUTH-006).
             Length is the number of Unicode code points (Q-01). A value of
-            only whitespace is rejected by the service, not by this schema.
+            only whitespace is rejected by the service, not by this schema. A
+            password of only whitespace returns HTTP 400 with
+            `pointer: "/password"` and `code: invalid_format` (Q-01, Q-25).
     LoginRequest:
       type: object
       required: [email, password]
@@ -691,9 +697,10 @@ components:
     ProductPage:
       type: object
       description: |
-        One page of products in `sku` ascending order (Q-05, Q-13). A page
-        beyond the last page has an empty `items` array and the real `total`
-        and `totalPages` (Q-24).
+        One page of products in `sku` ascending order in byte order, like
+        `ORDER BY sku COLLATE "C"`, and not the database locale (Q-05, Q-13). A
+        page beyond the last page has an empty `items` array and the real
+        `total` and `totalPages` (Q-24).
       required: [items, page, pageSize, total, totalPages]
       properties:
         items:
