@@ -341,7 +341,8 @@ components:
         The 1-based page number (Q-13). A page beyond the last page returns
         HTTP 200 with an empty `items` array and the real `total` and
         `totalPages` (Q-24). A value below 1 or above the maximum returns
-        HTTP 400 with `code: out_of_range` (Q-24, Q-25).
+        HTTP 400 with `code: out_of_range` (Q-24, Q-25). An empty value
+        (`page=`) returns HTTP 400 with `code: invalid_format` (Q-25).
       schema:
         type: integer
         minimum: 1
@@ -353,7 +354,9 @@ components:
       required: false
       description: |
         The number of items per page. The maximum is 100 (Q-04). A value
-        outside 1..100 returns HTTP 400 with `code: out_of_range` (Q-25).
+        outside 1..100 returns HTTP 400 with `code: out_of_range` (Q-25). An
+        empty value (`pageSize=`) returns HTTP 400 with `code: invalid_format`
+        (Q-25).
       schema:
         type: integer
         minimum: 1
