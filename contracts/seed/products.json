@@ -1,0 +1,218 @@
+[
+  {
+    "sku": "SKU-0001",
+    "name": "Phone Case",
+    "description": "A hard case for a phone.",
+    "price": {
+      "amount": 1999,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0002",
+    "name": "USB-C Cable",
+    "description": "A two-metre charging cable.",
+    "price": {
+      "amount": 1299,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0003",
+    "name": "USB-C Charger 65 W",
+    "description": "A 65 W charger with one USB-C port and a foldable plug.",
+    "price": {
+      "amount": 4999,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0004",
+    "name": "USB Hub 4-Port",
+    "description": "A four-port hub with one USB-C input and three USB-A outputs.",
+    "price": {
+      "amount": 2599,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0005",
+    "name": "USB Microphone",
+    "description": "A condenser microphone with a cardioid pattern and a mute button.",
+    "price": {
+      "amount": 7900,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0006",
+    "name": "USB Keyboard",
+    "description": "A full-size keyboard with quiet keys and a numeric keypad.",
+    "price": {
+      "amount": 3499,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0007",
+    "name": "USB Mouse",
+    "description": "A mouse with two buttons, a scroll wheel and a wired connection.",
+    "price": {
+      "amount": 1899,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0008",
+    "name": "USB Webcam",
+    "description": "A webcam with a 1080p sensor, a built-in microphone and a privacy shutter.",
+    "price": {
+      "amount": 5900,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0009",
+    "name": "USB Docking Station",
+    "description": "A docking station with two HDMI ports, two USB-A ports and one card reader.",
+    "price": {
+      "amount": 12900,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0010",
+    "name": "USB Desk Fan",
+    "description": "A small desk fan with three speeds and a quiet motor.",
+    "price": {
+      "amount": 1499,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0011",
+    "name": "USB Light",
+    "description": "A clip-on light with three brightness levels.",
+    "price": {
+      "amount": 899,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0012",
+    "name": "USB Speaker",
+    "description": "A compact speaker with two drivers and a volume dial.",
+    "price": {
+      "amount": 4599,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0013",
+    "name": "USB Extension Cable 3 m",
+    "description": "A three-metre extension cable with a reinforced connector.",
+    "price": {
+      "amount": 1599,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0014",
+    "name": "Laptop Sleeve with cable pocket",
+    "description": "A padded sleeve with one cable pocket and a soft lining.",
+    "price": {
+      "amount": 2999,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0015",
+    "name": "100% Cotton T-Shirt",
+    "description": "A crew-neck shirt made of cotton.",
+    "price": {
+      "amount": 1899,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0016",
+    "name": "Desk_Lamp LED",
+    "description": "An LED lamp with three colour temperatures and a touch switch.",
+    "price": {
+      "amount": 3499,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0017",
+    "name": "Навушники Бездротові",
+    "description": "Бездротові навушники з шумозаглушенням і футляром.",
+    "price": {
+      "amount": 8999,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0018",
+    "name": "Free Sticker Pack",
+    "description": "A pack of five vinyl stickers with the ShopFlow logo.",
+    "price": {
+      "amount": 0,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0019",
+    "name": "Diamond Stud Earrings",
+    "description": "A pair of stud earrings with two diamonds and a white gold setting.",
+    "price": {
+      "amount": 999999999,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0020",
+    "name": "Professional Aluminium Laptop Stand with Adjustable Height, Integrated Cable Channel, Silicone Feet, Foldable Frame, Carrying Pouch and a 2-Year Warranty for Notebooks from 11 to 17 Inches, Space Grey",
+    "description": "A laptop stand with an adjustable height, a cable channel and silicone feet.",
+    "price": {
+      "amount": 24900,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0021",
+    "name": "Cable Organiser Set",
+    "description": "The Cable Organiser Set keeps charging cables, adapters and small accessories in one place. The set contains five reusable hook-and-loop straps, two adhesive clips and one zip pouch. Each strap adjusts from 10 cm to 25 cm, so it holds a thin headphone cable and a thick power lead. The adhesive clips use a removable backing, and the backing leaves no residue on glass, metal or painted wood. The pouch is made of recycled polyester with a water-resistant coating and a two-way zip. It measures 18 x 12 x 4 cm and weighs 96 g. The set fits a desk drawer, a laptop bag or a travel case. Clean the straps with a damp cloth, and do not put the pouch in a washing machine. The set has a two-year warranty. Each strap carries a small hook, so the straps stay together when you store the set. The clips hold a cable of up to 6 mm in diameter. The pouch has two inner pockets and one loop for a pen. The set comes in a paper sleeve that shows the contents and the care instructions. The set is suitable for a home office, a studio or a classroom. The straps are also useful for a garden hose, a tent pole or a ski pole. Do not use the straps near a heat source, and do not pull a strap with sharp tools. The warranty covers a broken clip and a torn strap, but it does not cover a cut strap or a lost pouch. The set is part of the ShopFlow desk range, together with a monitor riser, a footrest and a pen tray. Each item in the range uses the same recycled polyester and the same paper packaging. The set is available in graphite, sand and navy, and the colour does not change the contents. Keep the set away from a sharp edge, and store the set in a dry place. The set is not a toy, so keep it away from a small child. The straps are not a load-bearing device, and the maximum load of one strap is 5 kg. Do not use a strap to lift a heavy object. Clean the clips with a dry cloth, and do not use a solvent on the pouch. The zip needs no oil, and a damaged zip is a warranty case. Keep the box for a return.",
+    "price": {
+      "amount": 1299,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0022",
+    "name": "Wireless Charging Pad",
+    "description": "A charging pad with a 15 W coil and a non-slip surface.",
+    "price": {
+      "amount": 3999,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0023-A",
+    "name": "Phone Stand Mini",
+    "description": "A compact stand for a phone, with a fixed angle.",
+    "price": {
+      "amount": 1499,
+      "currency": "EUR"
+    }
+  },
+  {
+    "sku": "SKU-0023A",
+    "name": "Phone Stand",
+    "description": "A folding stand for a phone or a small tablet.",
+    "price": {
+      "amount": 1799,
+      "currency": "EUR"
+    }
+  }
+]
